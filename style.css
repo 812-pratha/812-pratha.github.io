@@ -1117,7 +1117,14 @@ footer {
 /* ── Responsive ─────────────────────────────── */
 @media (max-width: 960px) {
   #hero .container { grid-template-columns: 1fr; }
-  .hero-right { display: none; }
+  .hero-right {
+    display: flex;
+    justify-content: center;
+    padding-top: var(--s-6);
+  }
+  .hero-right .deco-star,
+  .hero-right .deco-butterfly-hero { display: none; }
+  .portrait { max-width: 240px; }
   .work-entry { grid-template-columns: 1fr; }
   .work-entry:nth-child(even) .work-visual,
   .work-entry:nth-child(even) .work-text { order: unset; }
@@ -1127,6 +1134,7 @@ footer {
   .about-cards { grid-template-columns: 1fr 1fr; }
   .hero-ghost  { font-size: clamp(4rem, 32vw, 10rem); }
   .reel-outer  { width: 100%; max-width: 100%; } /* full width on small screens */
+  .footer-year { margin-right: 3.5rem; } /* stop cat icon overlapping the year */
 }
 @media (max-width: 480px) {
   .about-cards { grid-template-columns: 1fr; }

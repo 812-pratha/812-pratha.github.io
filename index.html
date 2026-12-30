@@ -212,12 +212,12 @@
 
           <div class="story-block">
             <span class="story-label">what I learned</span>
-            <p class="story-text todo">[TODO: one true thing — where did the LLM judge get it confidently wrong? What did your test cases catch that you'd have missed? What would you change first?]</p>
+            <p class="story-text">LLM judges are confidently wrong on numeric claims. A figure that is close to the source gets called supported; the numeric-drift check catches the cases where close is still wrong.</p>
           </div>
 
           <div class="story-block">
             <span class="story-label">stack</span>
-            <p class="story-text">Python, LLM APIs (web search), OpenAlex, Europe PMC. <span class="todo">[TODO: confirm which model(s) the judge actually uses. Safe fallback: "an LLM judge, called through OpenRouter".]</span></p>
+            <p class="story-text">Python, LLM APIs (web search), OpenAlex, Europe PMC; an LLM judge via OpenRouter.</p>
           </div>
 
           <div class="story-outcome">Deployed. CALF has asked me to take it further, so I'm doing that in January.</div>
@@ -266,7 +266,7 @@
 
         <div class="work-text">
           <h3 class="work-entry-title">Synthetic Medical Images</h3>
-          <div class="work-entry-tag">GAN · Corneal Dystrophy · <span class="todo">[TODO: confirm — internship or college mini-project with a team of 4?]</span> · Jul 2026 – present</div>
+          <div class="work-entry-tag">GAN · Corneal Dystrophy · Team of 4 · KJSCE · Jul 2026 – present</div>
 
           <div class="story-block">
             <span class="story-label">the problem</span>
@@ -279,16 +279,10 @@
           </div>
 
           <div class="story-block">
-            <span class="story-label">what I learned</span>
-            <p class="story-text todo">[TODO: one thing about how the generator's habits showed up in the images — mode collapse, artefacts, something a metric missed. Only write it if it happened.]</p>
-          </div>
-
-          <div class="story-block">
             <span class="story-label">stack</span>
             <p class="story-text">Python, GAN, DCGAN, PyTorch</p>
           </div>
 
-          <!-- TODO: add status line once confirmed — actively running experiments, paused, or submitted? -->
           <div class="story-outcome">In progress.</div>
         </div>
 
@@ -317,7 +311,7 @@
 
           <div class="story-block">
             <span class="story-label">what I learned</span>
-            <p class="story-text todo">[TODO: one honest thing — where the GAN hit its ceiling, what that showed you about the limits of the approach, why diffusion models are next]</p>
+            <p class="story-text">Three variants later, the ceiling was the same. GANs trained, faces didn't quite land. The gap between a metric improving and a person calling the output a face is wider than the architecture makes it look — that's what pushed diffusion models to the top of the list.</p>
           </div>
 
           <div class="story-block">
@@ -597,12 +591,6 @@
       </ul>
     </div>
 
-    <!-- reading log -->
-    <div class="reading-log">
-      <div class="reading-log-label">reading log</div>
-      <p class="reading-log-empty-state">This fills in as I actually do things. If it says queued, I haven't read it yet.</p>
-      <ul id="reading-log-list" aria-label="Reading log"></ul>
-    </div>
   </div>
 </section>
 
@@ -616,7 +604,7 @@
 
     <p class="about-intro">
       Third year B.Tech, KJ Somaiya College of Engineering, Mumbai. Electronics and Computer Engineering,
-      CGPA 9.23<!-- TODO: confirm — resume says 9.23, previous site said 9.47. Update to whichever is current. -->.
+      CGPA 9.23.
       India.
     </p>
 
@@ -681,7 +669,7 @@
       If you're working on AI safety or animal welfare, or you've read something I should read, write to me. I reply.
     </p>
     <a href="mailto:prathaother@gmail.com" class="contact-email">prathaother@gmail.com</a>
-    <a href="#" class="contact-email todo" aria-hidden="true">[TODO: add cv.pdf and replace # with the actual path]</a>
+    <a href="Pratha_Nagpal_Resume_Research.pdf" class="contact-email" target="_blank" rel="noopener noreferrer">↓ CV</a>
   </div>
 </section>
 
@@ -953,7 +941,7 @@
       p.classList.add('portrait-visible');
       // unlock tilt once entrance animation finishes
       setTimeout(() => { tiltActive = true; }, 700);
-    }, 2050);
+    }, 900);
   }
 
   if (document.readyState === 'loading') {
