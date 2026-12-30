@@ -92,9 +92,12 @@
           <text x="320" y="335" font-family="'Arial Black','Arial',sans-serif"
                 font-size="34" font-weight="900" fill="#000000"
                 text-anchor="middle">PROTECTION</text>
-          <text x="320" y="400" font-family="'Arial Black','Arial',sans-serif"
+          <text x="320" y="390" font-family="'Arial Black','Arial',sans-serif"
                 font-size="11" letter-spacing="3" fill="#ffffff" opacity=".25"
                 text-anchor="middle">electricsheep.is ↗</text>
+          <text x="320" y="430" font-family="'Caveat','Caveat Brush',cursive"
+                font-size="26" fill="#FF00CC" opacity=".7"
+                text-anchor="middle">coming soon</text>
         </svg>
       </a>`;
   }
